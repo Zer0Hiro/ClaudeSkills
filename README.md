@@ -1,4 +1,4 @@
-# CludeSkills
+# ClaudeSkills
 
 | Skill | What it does |
 |---|---|
@@ -13,8 +13,8 @@
 Inside Claude Code:
 
 ```
-/plugin marketplace add Zer0Hiro/CludeSkills
-/plugin install slopa@cludeskills
+/plugin marketplace add Zer0Hiro/ClaudeSkills
+/plugin install slopa@claudeskills
 ```
 
 Use it with `/slopa:tldr4me`, or just ask "explain this task to me" / "make me a guide for this lab".
@@ -22,9 +22,9 @@ Use it with `/slopa:tldr4me`, or just ask "explain this task to me" / "make me a
 **Option B: as a plain skill**
 
 ```bash
-git clone https://github.com/Zer0Hiro/CludeSkills.git
+git clone https://github.com/Zer0Hiro/ClaudeSkills.git
 mkdir -p ~/.claude/skills
-cp -r CludeSkills/skills/tldr4me ~/.claude/skills/
+cp -r ClaudeSkills/skills/tldr4me ~/.claude/skills/
 ```
 
 Use it with `/tldr4me`.
@@ -38,9 +38,9 @@ tldr4me publishes its guide with Claude's artifacts tool, so that tool must be a
 **Option B: as a plain skill**
 
 ```bash
-git clone https://github.com/Zer0Hiro/CludeSkills.git
+git clone https://github.com/Zer0Hiro/ClaudeSkills.git
 mkdir -p ~/.claude/skills
-cp -r CludeSkills/skills/vpp ~/.claude/skills/
+cp -r ClaudeSkills/skills/vpp ~/.claude/skills/
 ```
 
 Use it with `/vpp`.
@@ -61,8 +61,8 @@ Then type `/poteto-help` to get started.
 ## Install everything at once
 
 ```
-/plugin marketplace add Zer0Hiro/CludeSkills
-/plugin install slopa@cludeskills
+/plugin marketplace add Zer0Hiro/ClaudeSkills
+/plugin install slopa@claudeskills
 /plugin marketplace add michael-denyer/pstack-claude
 /plugin install pstack@pstack-claude
 ```
